@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/4.2/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -27,9 +28,9 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
-PAYPAL_CLIENT_ID = "AXjvs_1mb5kowJImfLvqo9Y2ABNpCEwFhlBNHUftBpfutrCFPU74sUftTQpCifCdLZOv6FscW3A3SSGe"
-PAYPAL_CLIENT_SECRET = "EBl8Hgzfry2_eqEANHe5NqJnmC-tqBy5oVuKPWtEq-5k-iXjaAPgiCY7twW_UipuEek4LMFH7r3g-Kv1"
-PAYPAL_MODE = "sandbox"
+PAYPAL_CLIENT_ID = os.getenv('PAYPAL_CLIENT_ID')
+PAYPAL_CLIENT_SECRET = os.getenv('PAYPAL_CLIENT_SECRET')
+PAYPAL_MODE = os.getenv('PAYPAL_MODE')
 
 
 # Application definition
